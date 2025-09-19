@@ -1,0 +1,65 @@
+body {
+    font-family: Calibri, Helvetica, sans-serif;
+}
+
+p {
+    font-family: Calibri, Helvetica, sans-serif;
+}
+
+h1, h2, h3 {
+    font-family: "Courier New", Courier, monospace;
+    color: red;
+}
+
+a:link {
+    color: red;
+}
+
+a:visited {
+    color: green;
+}
+
+input[type="submit"] {
+    background-color: lightgray;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: red;
+    color: white;
+}
+
+input[type="submit"]:active {
+    background-color: green;
+    color: white;
+}
+
+ul {
+    list-style-type: square;
+}
+
+ol {
+    list-style-type: lower-roman;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+tr:nth-child(even) {
+    background-color: lightgray;
+}
+
+tr:hover {
+    background-color: lightblue;
+}

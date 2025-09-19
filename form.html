@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thomas Huynh - Huynhers Form</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h2>Product Inquiry Form</h2>
+        <h4>Please fill out the form below.</h4>
+        <nav>
+            <p><a href="index.html">Back to Introductory Page</a></p>
+        </nav>
+    </header>
+
+    <main>
+        <form action="#" method="post">
+            <div>
+                <label for="fullName">Full Name:</label><br>
+                <input type="text" id="fullName" name="fullName" placeholder="John Doe">
+            </div>
+            <div>
+                <label for="password">Password:</label><br>
+                <input type="password" id="password" name="password">
+            </div>
+            
+            <p>Preferred Contact Method:</p>
+            <div>
+                <input type="radio" id="emailContact" name="contactMethod" value="email">
+                <label for="emailContact">Email</label><br>
+                <input type="radio" id="phoneContact" name="contactMethod" value="phone">
+                <label for="phoneContact">Phone</label><br>
+                <input type="radio" id="mailContact" name="contactMethod" value="mail">
+                <label for="mailContact">Postal Mail</label>
+            </div>
+
+            <p>Interests:</p>
+            <div>
+                <input type="checkbox" id="productNews" name="interests" value="news">
+                <label for="productNews">Product News</label><br>
+                <input type="checkbox" id="promotions" name="interests" value="promotions">
+                <label for="promotions">Special Promotions</label>
+            </div>
+
+            <div>
+                <label for="favoriteProduct">Favorite Product:</label><br>
+                <select id="favoriteProduct" name="favoriteProduct" multiple>
+                    <option value="alpha">Product Alpha</option>
+                    <option value="beta">Product Beta</option>
+                    <option value="gamma">Product Gamma</option>
+                    <option value="delta">Product Delta</option>
+                    <option value="epsilon">Product Epsilon</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="appointmentDate">Appointment Date:</label><br>
+                <input type="date" id="appointmentDate" name="appointmentDate" required>
+            </div>
+            
+            <br>
+            <input type="submit" value="Send Inquiry">
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Huynhers. All rights reserved.</p>
+    </footer>
+</body>
+</html>
